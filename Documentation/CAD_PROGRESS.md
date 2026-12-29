@@ -30,4 +30,23 @@
 ### Reference
 [GrabCAD pan-tilt servo bracket assembly with Eachine 1000 camera](https://grabcad.com/library/pan-tilt-servo-bracket-assembly-with-eachine-1000-camera-1) — mechanical inspiration, not a blueprint.
 
-**Status:** CAD work in progress. No fabricated assembly, physical tests, or tracking accuracy measurements yet.
+**Status at this milestone:** CAD work in progress. No fabricated assembly, physical tests, or tracking accuracy measurements yet.
+
+## December 29, 2026 — Initial CAD prototype (v0.1.0)
+- Completed the full initial digital assembly in Fusion 360 and exported a native F3Z archive and STEP AP242 file.
+- CAD product names identify the base plate, pan servo mount, pan platform, MG90S reference servo, camera cradle, PCA9685 mount, Pico mount, revised tilt brackets, and horn test component.
+- Exported a 1920 × 1080 assembly preview.
+- Preserved November component models and preliminary assembly as historical revisions.
+
+### Files
+- [Fusion archive](../CAD/Assembly/AOTS_v0.1.0.f3z)
+- [STEP assembly](../CAD/Assembly/AOTS_v0.1.0.step)
+- [Assembly preview](../Images/AOTS_v0.1.0_Assembly.webp)
+
+### Verification before fabrication
+- Measure actual servos, camera, mounting hardware, and electronics.
+- Check mechanical interfaces, fastener fit, horn attachment, interference, and travel limits.
+- Evaluate actuator loading and prepare printed-part manufacturing files.
+- Fabricate, assemble, then test hardware and tracking functionality.
+
+**Status:** Initial CAD prototype complete. No 3D-printed or physically assembled prototype; motion and tracking performance remain unvalidated.

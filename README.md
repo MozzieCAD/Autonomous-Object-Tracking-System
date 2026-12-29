@@ -1,6 +1,20 @@
 # Autonomous Object Tracking System (AOTS)
 
-**Status (November 11, 2026):** Mechanical CAD assembly in progress. Initial base plate files have been documented in the repository; pan/tilt components are being modeled in Fusion 360. Hardware has been ordered but has not yet been assembled or tested.
+**Status (December 29, 2026):** Initial CAD prototype v0.1.0 completed in Autodesk Fusion 360. The digital mechanical assembly is documented below. Physical fabrication, hardware integration, motion testing, and autonomous tracking validation remain pending.
+
+![AOTS v0.1.0 — Initial CAD prototype](Images/AOTS_v0.1.0_Assembly.webp)
+
+## Latest milestone — v0.1.0 (December 29, 2026)
+
+Completed the initial digital assembly of the two-axis camera platform. The CAD export includes the base plate, pan servo mount, pan platform, servo reference geometry, camera cradle, PCA9685 and Pico mounting provisions, revised tilt brackets, and a horn test component.
+
+| Artifact | Description |
+| --- | --- |
+| [Fusion 360 archive](CAD/Assembly/AOTS_v0.1.0.f3z) | Native assembly and linked designs |
+| [STEP AP242](CAD/Assembly/AOTS_v0.1.0.step) | Neutral assembly geometry for CAD exchange |
+| [Assembly preview](Images/AOTS_v0.1.0_Assembly.webp) | Isometric view of the digital prototype |
+
+The design has not been 3D printed or physically assembled. The servo reference is used for packaging; hardware fit, joint travel, load capacity, and manufacturability have not been validated.
 
 ## Overview
 An independent mechanical engineering and robotics project to design, fabricate, and evaluate a low-cost desktop, two-axis pan/tilt object-tracking platform. A camera will detect a moving object, a host computer will calculate tracking error, and a Raspberry Pi Pico will command servo movement. Initial demonstrations will use a camera and/or LED indicator rather than a laser.
@@ -37,7 +51,7 @@ The servos will use a suitable external regulated power supply, with a common gr
 
 ## Repository structure
 - `CAD/` — editable Fusion 360 designs and neutral exports; see [CAD organization](CAD/README.md)
-  - `CAD/Assembly/` — future complete assembly exports
+  - `CAD/Assembly/` — complete assembly exports, versioned by filename
   - `CAD/Components/` — future individual component exports
 - `Firmware/` — Pico MicroPython firmware
 - `Computer-Vision/` — host-side Python/OpenCV software
@@ -53,7 +67,8 @@ Folders for future files may not appear in GitHub until they contain committed f
 - [x] Create and export initial base plate CAD model (Fusion 360 and STEP AP242)
 - [x] Model initial pan servo collar, pan platform, and dual tilt support brackets
 - [x] Establish rigid CAD relationships between stationary mount/base and platform/bracket subassembly
-- [ ] Complete servo fastening, horn connections, pan/tilt revolute joints, and camera cradle
+- [x] Complete and export the initial digital CAD assembly (v0.1.0)
+- [ ] Verify servo fastening, horn connections, pan/tilt revolute joints, and camera cradle against real hardware
 - [ ] Verify clearances, travel limits, fastener fit, and actuator loading
 - [ ] Fabricate and assemble first prototype
 - [ ] Demonstrate manual pan/tilt control
@@ -64,9 +79,11 @@ Folders for future files may not appear in GitHub until they contain committed f
 ## Current progress
 **Milestone 1 — Initial base plate CAD (November 10, 2026):** Modeled a rounded rectangular base plate with four through-holes in Fusion 360. Initial source and STEP AP242 exports are documented as `CAD/AOTS_Base_Plate_v1.f3d` and `CAD/AOTS_Base_Plate_v1.step`. Geometry is not yet validated for manufacturing.
 
-**Milestone 2 — Pan/tilt mechanical layout (November 11, 2026):** Modeled a pan servo mounting collar, a nominal 60 mm diameter × 4 mm thick circular pan platform, and two upright tilt support brackets. Set up rigid CAD assembly relationships and imported an MG90S servo reference model to study positioning. The pan shaft-to-platform connection, tilt axis, servo mounting fasteners, camera cradle, and complete motion simulation remain unfinished. These newer CAD models are work in progress; their publication in the repository has not been verified.
+**Milestone 2 — Pan/tilt mechanical layout (November 11, 2026):** Modeled a pan servo mounting collar, a nominal 60 mm diameter × 4 mm thick circular pan platform, and two upright tilt support brackets. Set up rigid CAD assembly relationships and imported an MG90S servo reference model to study positioning. The pan shaft-to-platform connection, tilt axis, servo mounting fasteners, camera cradle, and complete motion simulation remain unfinished. These notes record the historical design state; subsequent assembly files are versioned separately.
 
-**Next milestone:** Finish the mechanical drive interfaces and camera cradle, verify the real servos' dimensions when parts arrive, and evaluate clearances and servo loading before fabrication. No physical prototype or tracking performance results are available yet.
+**Milestone 3 — Initial CAD prototype (December 29, 2026):** Completed and exported the first full digital assembly as v0.1.0. See the artifact links above and the CAD development log for component details.
+
+**Next milestone:** Verify actual hardware dimensions and interfaces, check clearances and actuator loading, and prepare original parts for 3D printing. No physical prototype or tracking performance results are available yet.
 
 For more detail, see [CAD progress notes](Documentation/CAD_PROGRESS.md).
 
